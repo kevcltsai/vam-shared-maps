@@ -40,6 +40,7 @@
 |---|---|
 | [財富的法則](https://kevcltsai.github.io/vam-shared-maps/maps/about_wealth.html) |  |
 | [AI與哲學圖文書](https://kevcltsai.github.io/vam-shared-maps/maps/ai_and_philosophy.html) |  |
+| [寫 AI skill 時可以借用的概念](https://kevcltsai.github.io/vam-shared-maps/maps/ai_efficient_prompts.html) |  |
 | [42歲女性的瘦身與美容](https://kevcltsai.github.io/vam-shared-maps/maps/for_her.html) |  |
 | [背部伸展](https://kevcltsai.github.io/vam-shared-maps/maps/muscle_stretches.html) |  |
 | [哲學圖文書, 哲學家怎麼解決你的煩惱](https://kevcltsai.github.io/vam-shared-maps/maps/philosophy_2.html) |  |
