@@ -45,6 +45,7 @@
 | [42歲女性的瘦身與美容](https://kevcltsai.github.io/vam-shared-maps/maps/for_her.html) |  |
 | [背部伸展](https://kevcltsai.github.io/vam-shared-maps/maps/muscle_stretches.html) |  |
 | [哲學圖文書, 哲學家怎麼解決你的煩惱](https://kevcltsai.github.io/vam-shared-maps/maps/philosophy_2.html) |  |
+| [各種職業的思維模式](https://kevcltsai.github.io/vam-shared-maps/maps/professional_mindsets.html) |  |
 | [心理學圖文書](https://kevcltsai.github.io/vam-shared-maps/maps/psychology.html) |  |
 | [不想讓你知道的世界真相](https://kevcltsai.github.io/vam-shared-maps/maps/untold_truth.html) |  |
 
